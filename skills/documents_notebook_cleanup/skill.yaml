@@ -1,0 +1,30 @@
+name: documents_notebook_cleanup
+title: Clean notebooks without losing stage boundaries
+description: Clean comments and text in a notebook or structured document at the user's granularity, keep short markers for each sub-stage, and verify the executable content is unchanged before reporting done.
+category: Writing
+include_in_prompt: false
+amends:
+  skill: documents
+  reviewed_revision: 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:d4974d60
+  - message:1f1c2c20
+  - message:0e7b258a
+  - message:47f8c5b5
+  - assistant-msg-01a26e56
+  - assistant-msg-01a26e62
+  - assistant-msg-01a26e65
+  - assistant-msg-1a5bdc37
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every notebook or structured document cleanup where the user asks to remove unnecessary comments or text shows short markers retained or added at sub-stage boundaries, a reported diff or equivalent check confirming executable code is unchanged, and no same-session correction that comments were removed too far or left too sparse. Any Colab or Drive banner diagnosis in that window is preceded by a check of the file sharing and owner state.
+    window_days: 30
+  needs_review: false
+  rationale: On 13 Dec 2026 the user asked to delete unnecessary comments and text without changing code (message:d4974d60). The first cleanup removed all markdown cells and comment lines (assistant-msg-01a26e56), the user corrected that no comments at all went too far (message:1f1c2c20), a one-line-per-cell pass was still corrected as too sparse to show sub-stage boundaries such as imputation versus encoding (message:0e7b258a), and only a pass with short sub-stage markers and a code-unchanged check settled it (assistant-msg-01a26e62). In the same session a Colab Run all problem was first diagnosed from a guessed sharing cause (assistant-msg-01a26e65, message:47f8c5b5) and corrected only after a Drive check showed the file was unshared with a single owner (assistant-msg-1a5bdc37). The system documents skill at revision 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5 says to preserve comments and structure and verify consequential details, but gives no method for choosing comment granularity when a cleanup request is ambiguous and no step to check sharing state before diagnosing a platform banner. This narrow amendment adds sub-stage markers, a granularity question when ambiguous, a code diff check, and a sharing state check. Other candidates were checked and rejected. Cron runs in the window all succeeded with no failed runs. The 50 tool failures carry no detail beyond tool names. The repeated handoff suppressions are system cadence policy. The documents_dummy_examples amendment is still inside its measurement window and covers a different failure, so it is not re-proposed or layered here.
+  review_after: 2027-01-12T09:24:21.649942+00:00
+  reviewed_at: 2026-12-13T09:24:21.649942+00:00
+  run_id: sirun_79e4c090481f448a8f4f45214670cb38

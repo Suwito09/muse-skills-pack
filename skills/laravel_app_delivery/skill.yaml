@@ -1,0 +1,23 @@
+name: laravel_app_delivery
+title: Laravel App Delivery Check
+description: Verify a Laravel app before delivery and push by auditing roles and CRUD, labeling the preview honestly, checking the remote GitHub file list, and verifying the environment and deploy target before you promise.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-62f54a90
+  - message:assistant-msg-64eb9909
+  - message:assistant-msg-efa3a388
+  - message:assistant-msg-4c354c88-a1e2-4e2b-aaa8-e976971ac810
+  - message:assistant-msg-341823c9-62e0-467d-a43b-da14569a7514
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, at least one Laravel delivery or deploy attempt shows a PHP version check at session start and a server Running check plus an SSH port check before a deploy promise, with no deploy promised on an unreachable port or domain, and the original remote file list and role and CRUD checks still appear in deliveries.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 2026-11-30 the environment and the deploy target were assumed rather than verified, and both assumptions failed in the same day. PHP 8.4 was lost twice when the VM was replaced, because installs outside ~/workspace do not survive a replacement, so work had to be reinstalled mid-task. The Altare deploy was presented as sufficient, then stalled: the SSH port 26658 stayed silent while ports 80 and 443 answered, the console showed the node down since 14:00 WIB with an incident banner, and the web port and domain could not serve the app, which forced a pivot to the Tencent CVM (message:assistant-msg-62f54a90, message:assistant-msg-64eb9909, message:assistant-msg-efa3a388). The current laravel_app_delivery skill, read at ~/workspace/custom-skills/laravel_app_delivery/SKILL.md, has no session-start environment check and no console or port check before a deploy promise, so the new section adds exactly those checks to the managed skill that already owns delivery verification. The 98 terminal tool failures carry no error detail beyond the tool name, and the repeated handoff suppressions are policy cadence findings, so no proposal is made for either, matching the prior run''s rejection of both.'
+  review_after: 2026-12-30T09:23:58.305032+00:00
+  reviewed_at: 2026-11-30T09:23:58.305032+00:00
+  run_id: sirun_3fab88d2f68a4a51b2f5032087404e77

@@ -1,0 +1,37 @@
+name: documents_pipeline_consistency
+title: Verify pipeline order before revising a manuscript
+description: Verify a methodology flow against the actual notebook order, write results stages only from processes present in the code, and map flow diagram boxes to subchapters before revising a manuscript.
+category: Writing
+include_in_prompt: false
+amends:
+  skill: documents
+  reviewed_revision: 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:0ba2ee5a-0e52-45da-bfb0-4e8884b98b66
+  - message:b0800fe6-b4b1-4370-99c3-897a5d2d2f3d
+  - message:9420db37-a411-4cad-bb66-9bbcf28a59dc
+  - message:5bf74013-53ab-413c-96b4-b0b6ee226cc9
+  - message:85a00648-884d-4632-98ab-e91c6bbfd964
+  - assistant-msg-01a2726a-fc73-7c54-bb71-051f186af974
+  - assistant-msg-01a2726f-43d6-78a8-8a1e-8f88603a5240
+  - assistant-msg-01a2735e-fc0f-7823-972f-7956889890ae
+  - assistant-msg-7aa2d30b-d5a7-3522-ac17-5737a4131df5
+  - message:b577e8f9-2089-483f-b32e-1c5368c3abaa
+  - message:bc0db742-0071-44cb-af90-6d20c89f6bae
+  - assistant-msg-01a27ed5-1883-78a5-b7c6-e62affddc9bf
+  - message:9fbb4dc8-239e-4f09-a216-1f7aa926ac63
+  - assistant-msg-01a27ef7-59d8-76ae-8e48-289acd32e8a2
+  - message:5e415453-83c3-470d-a725-e102fa971932
+  - message:d83f6aae-30f1-4558-a941-08ffdecda813
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every methodology revision that moves, splits, merges or renames a pipeline stage shows a check against the actual notebook or script order, a statement of any reported process numbers the change would alter, and a confirmation of who performs an ambiguous stage before it is named or recommended, with no same session correction that an endorsed reorder contradicts the code or a reported total, that a written stage contains a process absent from the code, that a step was pulled earlier for implementation ease, or that a diagram box has no matching subchapter or uses a new format.
+    window_days: 30
+  needs_review: false
+  rationale: "On 14 Dec 2026 the user asked for a research flow diagram with expert feature elimination as stage 4 (message:0ba2ee5a-0e52-45da-bfb0-4e8884b98b66). The first diagram placed that elimination before preprocessing and the reply handwaved the derived value calculation as using a separately saved column (assistant-msg-01a2726a-fc73-7c54-bb71-051f186af974), until the user caught that the column would miss imputation if eliminated first (message:9420db37-a411-4cad-bb66-9bbcf28a59dc). In the same session a preprocessing validation stage was read as expert validation and recommended on that basis (assistant-msg-01a2726f-43d6-78a8-8a1e-8f88603a5240), until the user corrected that it was a code check, not doctor validation (message:5bf74013-53ab-413c-96b4-b0b6ee226cc9). Later the user proposed splitting elimination into an early stage plus a later stage for one column (message:85a00648-884d-4632-98ab-e91c6bbfd964) and the reply endorsed it as cleaner with identical results without checking the notebook (assistant-msg-01a2735e-fc0f-7823-972f-7956889890ae). A later verification showed the code imputes and encodes all columns first and drops them together after the derived value, so the reported missing total in the manuscript would change under a true early elimination even though final metrics stay identical (assistant-msg-7aa2d30b-d5a7-3522-ac17-5737a4131df5), and the user froze all changes pending a decision (message:b577e8f9-2089-483f-b32e-1c5368c3abaa). The system documents skill at revision 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5 says to verify consequential details against the source but gives no method for checking pipeline order, stage dependencies, affected process numbers or an ambiguous stage actor before endorsing a reorder. Other candidates were checked and rejected. The failed Jarvis check-in cron was reported by its worker with the rejection reason, delivered early enough for the user to claim it himself, and verified afterwards, so no new skill is grounded in it. The other two managed documents amendments and the relay probe skill are still inside their measurement windows with no new incident against them in this window. On 16 Dec 2026 a results chapter was written with exploratory sub-subchapters that are not in the notebook (message:bc0db742-0071-44cb-af90-6d20c89f6bae, assistant-msg-01a27ed5-1883-78a5-b7c6-e62affddc9bf), a later split and label mapping step was pulled into an earlier cell for implementation ease (message:9fbb4dc8-239e-4f09-a216-1f7aa926ac63, assistant-msg-01a27ef7-59d8-76ae-8e48-289acd32e8a2), and on 17 Dec a rebuilt diagram used a new format and boxes for steps that are not subchapters (message:5e415453-83c3-470d-a725-e102fa971932, message:d83f6aae-30f1-4558-a941-08ffdecda813). The inventory, convenience-move, stored-output and diagram mapping rules were added for these failures."
+  review_after: 2027-01-14T09:30:00+00:00
+  reviewed_at: 2026-12-15T09:30:00+00:00
+  run_id: sirun_20261217_pipeline_consistency_update

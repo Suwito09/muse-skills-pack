@@ -1,0 +1,15 @@
+name: "muse-self-guide"
+title: "Muse Self Guide (班子组织法)"
+description: "Organize Muse into a personal team with a coordinator main chat, department/project side chats, layered memory, compaction rotation, dispatch-and-acceptance rules, daily/weekly review, backup/recovery and self-upgrade reports awaiting owner approval. Use when the user asks to set up the Muse team, walk through the self guide, organize side chats, memory layers, compaction rotation, daily review, weekly review, or self-upgrade. Installed 2026-12-15 from github.com/erick-hj010/muse-self-guide (MIT, zero executable code, checksums verified). Report in the owner's language (Indonesian)."
+category: "Productivity"
+triggers:
+  - "muse-self-guide"
+  - "self guide"
+  - "set up my Muse team"
+  - "organize my side chats"
+  - "memory layers"
+  - "compaction rotation"
+  - "self-upgrade"
+  - "daily review"
+  - "weekly review"
+include_in_prompt: true

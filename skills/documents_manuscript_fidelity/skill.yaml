@@ -1,0 +1,39 @@
+name: documents_manuscript_fidelity
+title: Keep a manuscript faithful when excerpting, adding or auditing it
+description: Preserve a manuscript's full content and calculation format when excerpting or converting it, mirror its stage format when building new subchapters, clean Word files built from the source draft, verify embedded figures in place, and audit it against its own text before claiming an inconsistency.
+category: Writing
+include_in_prompt: false
+amends:
+  skill: documents
+  reviewed_revision: 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:f2a4d94f-1dbb-4c38-b274-1b2f35b584b4
+  - message:32a0a3a2-2730-4702-b6eb-8c9d0af80d76
+  - message:9e933e8a-d8d9-4583-b71b-59be71808cb5
+  - assistant-msg-01a2777e-1ebe-7a5d-9ad1-e6e18752ac25
+  - message:7daab36a-fabf-4b93-aa2e-ed8a3897bd04
+  - message:f90a323c-8f1d-4e5e-be3d-1a111a238758
+  - message:209c8dcf-ce2c-4015-9346-8b063e628885
+  - message:ca434cc3-43ab-4a00-a99a-a68dc08493eb
+  - assistant-msg-01a27953-f5c4-77c4-bbbf-e0a2e3189425
+  - message:c9deba61-e7d0-41df-b21c-23d0e4e06e0f
+  - message:ba9cfc94-9890-4f0b-8a8d-53805713e293
+  - assistant-msg-01a27997-c82e-7f5d-b8fc-9c2b582e7672
+  - assistant-msg-30ce69d8-48a7-ecab-cd56-96f59d0ebd9d
+  - message:9987155e-8bcd-40ab-800c-7f3e30571391
+  - assistant-msg-01a27ed7-92d5-704e-907b-303321090e16
+  - message:c5f6dd18-e8cc-4b69-a936-81765d648f51
+  - message:c8293849-595e-4107-86fa-a0e59b2b59eb
+  - assistant-msg-01a27f4e-b156-7c01-a7a6-f63fb3e8a836
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every manuscript excerpt, conversion, new subchapter build or calculation audit shows front and back matter included or only the named parts removed, rendered pages checked for equations in their original format, new pieces built stage by stage in the source font and structure, audit claims quoted from the manuscript itself with dummy values checked only for their own arithmetic, and no same session correction for missing cover or lists, lost or flattened equations, paragraph format replacing stage format, a quoted manuscript claim the text does not contain, or a reminder already fixed in the newest file, a delivered Word file bloated by inherited fonts or unused media, a caption whose image is not embedded, or an image placed outside the subchapter that discusses it.
+    window_days: 30
+  needs_review: false
+  rationale: "On 15 Dec 2026 the user asked for a PDF of chapters 1 to 3 only (message:f2a4d94f-1dbb-4c38-b274-1b2f35b584b4). The first PDF omitted the cover and lists until the user corrected it (message:32a0a3a2-2730-4702-b6eb-8c9d0af80d76), then equations vanished in conversion until the user said the content must stay whole (message:9e933e8a-d8d9-4583-b71b-59be71808cb5). The fix flattened stacked fractions into inline text (assistant-msg-01a2777e-1ebe-7a5d-9ad1-e6e18752ac25) until the user rejected the changed calculation format (message:7daab36a-fabf-4b93-aa2e-ed8a3897bd04), and only deleting the named chapters from the supplied PDF settled it (message:f90a323c-8f1d-4e5e-be3d-1a111a238758). In the same session an audit flagged the user declared dummy examples as errors (message:209c8dcf-ce2c-4015-9346-8b063e628885) and claimed the manuscript mentioned a remaining feature count it never mentions, mixing the manuscript story with the notebook pipeline, until the user asked where that was stated and the reply admitted the mix (message:ca434cc3-43ab-4a00-a99a-a68dc08493eb, assistant-msg-01a27953-f5c4-77c4-bbbf-e0a2e3189425). A new Word subchapter was first delivered outside the source stage format until the user asked for the source format instead of paragraphs (message:c9deba61-e7d0-41df-b21c-23d0e4e06e0f), and a dummy interface image drew a correction for stiff algorithm jargon (message:ba9cfc94-9890-4f0b-8a8d-53805713e293). A numbering reminder was also repeated from an older draft after the newest file already fixed it (assistant-msg-01a27997-c82e-7f5d-b8fc-9c2b582e7672), corrected only after rechecking that file (assistant-msg-30ce69d8-48a7-ecab-cd56-96f59d0ebd9d). The system documents skill at revision 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5 says to preserve formulas and structure and check the output layout, but gives no method for faithful chapter excerpts, equation loss on conversion, mirroring a stage format in a new subchapter, quoting the manuscript before claiming an inconsistency, or rechecking the newest file before repeating a reminder. Other candidates were checked and rejected. The pipeline consistency amendment worked in this window when the user ordered the code changed to the new flow and the reply reran all splits and reported the changed process total, so it stays as it is. The free service link checks, the Jarvis quota diagnosis and the password handling drew no user correction, and the two tool failures in what-went-wrong.md carry no detail beyond tool names. On 16 Dec 2026 a Word file built from the user draft carried inherited embedded fonts and unused media and previewed very slowly (message:9987155e-8bcd-40ab-800c-7f3e30571391, assistant-msg-01a27ed7-92d5-704e-907b-303321090e16), and figures were delivered as captions without embedded images and then outside their subchapter (message:c5f6dd18-e8cc-4b69-a936-81765d648f51, message:c8293849-595e-4107-86fa-a0e59b2b59eb, assistant-msg-01a27f4e-b156-7c01-a7a6-f63fb3e8a836). The cleaning, embedding, placement and reopen-and-render rules were added for these failures."
+  review_after: 2027-01-14T21:43:19+00:00
+  reviewed_at: 2026-12-15T21:43:19+00:00
+  run_id: sirun_20261217_manuscript_fidelity_update

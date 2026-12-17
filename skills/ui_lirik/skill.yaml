@@ -1,0 +1,12 @@
+name: "ui_lirik"
+title: "UI Edit Lyric Video (ui-lirik)"
+description: "Produce 1:1 1080x1080 60 FPS MP4 UI Edit and app interface lyric videos with deterministic HTML, CSS and SVG animation rendered through headless Chrome CDP and FFmpeg, and use it whenever the user asks for a UI edit lyric video, animasi lirik UI aplikasi, a music lyric edit across Google Maps, Spotify, iOS Settings, Chat, X, Video Editor, WordPad or Apple Music screens, or mentions ui-lirik, ui-edit-lyric or gaya V6."
+category: "Creation"
+triggers:
+  - "ui-lirik"
+  - "ui-edit-lyric"
+  - "animasi lirik UI"
+  - "UI edit lyric video"
+  - "gaya V6"
+  - "versi 6"
+include_in_prompt: true

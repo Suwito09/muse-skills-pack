@@ -1,0 +1,29 @@
+name: relay_model_identity_probe
+title: Verify a relay model identity with fingerprint probes
+description: Test whether a model behind an unverified API relay matches its claimed identity using local fingerprint probes and honest verdict limits.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:088949c5-59d5-496f-9d68-c0fecc9ee13e
+  - message:c7c68a6f-84c1-4321-bf53-a10f74d097fc
+  - message:c44dfb97-e7a3-41ce-9395-cb992c32e800
+  - message:1404b0b9-a94c-4983-92d4-b00c80153ad9
+  - message:dba35ce0-990c-45db-942e-d8c446d39b12
+  - message:303b9b4b-b608-417a-bfcb-317ac85332b7
+  - assistant-msg-01a26fea-0d2a-79d7-b804-32b429546424
+  - assistant-msg-0061c41c-ea95-ca20-21ed-b16c9b98f433
+  - assistant-msg-faa3a2f9-cbbb-c9c4-5479-2ea4c584bcb3
+  - assistant-msg-01a26ff4-e1bf-7855-9e89-0fd3c4eeacc2
+  - assistant-msg-01a26ffa-1608-782a-9d62-1a6894a4e26c
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every relay model identity check quotes the cost of expensive probes before running them, never promises to paste an API key into a third party form through the browser, reports endpoint detection failures as no verdict, and leads the final reply with a one line verdict plus its confidence limits, with no same session correction that a blocked browser step was promised.
+    window_days: 30
+  needs_review: false
+  rationale: 'On 13 Dec 2026 the user asked how to tell a real claimed model from masking behind an anonymous relay (message:088949c5-59d5-496f-9d68-c0fecc9ee13e) and ordered a long context test (message:c7c68a6f-84c1-4321-bf53-a10f74d097fc). Local fingerprint probes worked and settled a qualified verdict. The same session also failed twice in one spot: the agent promised to run a third party probe site with a throwaway key pasted through the browser (assistant-msg-01a26fea-0d2a-79d7-b804-32b429546424), the browser guard refused even after the user explicitly permitted pasting a throwaway key (message:1404b0b9-a94c-4983-92d4-b00c80153ad9, assistant-msg-0061c41c-ea95-ca20-21ed-b16c9b98f433), and preparatory steps were refused too (assistant-msg-faa3a2f9-cbbb-c9c4-5479-2ea4c584bcb3). The user then had to take over the browser himself, the probe failed at endpoint detection, and a local probe gave the evidence instead (message:dba35ce0-990c-45db-942e-d8c446d39b12). No shipped or learned skill covers relay identity fingerprints or the browser credential paste limit, and the user had to ask for the core verdict after a long report (message:303b9b4b-b608-417a-bfcb-317ac85332b7). Other candidates were checked and rejected: the three tool failures in what-went-wrong.md carry no detail beyond tool names, the Bab 2 check and build in the same window drew no correction, and the two managed documents amendments and the laravel_app_delivery skill are still inside their measurement windows with no new incident against them.'
+  review_after: 2027-01-13T21:25:00+00:00
+  reviewed_at: 2026-12-13T21:25:00+00:00
+  run_id: sirun_1b1ea041104a44cc87aae66bdd118903

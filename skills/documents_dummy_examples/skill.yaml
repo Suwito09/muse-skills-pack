@@ -1,0 +1,24 @@
+name: documents_dummy_examples
+title: Dummy examples in documents
+description: Keep illustrative examples truly dummy when revising a document, by using generic names and shifted counts and verifying no real names or results remain.
+category: Writing
+include_in_prompt: false
+amends:
+  skill: documents
+  reviewed_revision: 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:b99c953f-a16d-4667-825e-b08cf0f88c6f
+  - assistant-msg-01a2687e-4609-76c3-ae54-0591f0decf62
+  - assistant-msg-0740451b-3f6b-010e-48fd-02918b37cea3
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 30 days after install, every document revision where the user demanded dummy-only examples shows generic placeholder names, shifted example counts or peaks, and a reported search confirming no real names or result values remain, with no same-session correction for leaked real data.
+    window_days: 30
+  needs_review: false
+  rationale: 'The user demanded dummy-only examples with no real results (message:b99c953f-a16d-4667-825e-b08cf0f88c6f). The first delivered revision (assistant-msg-01a2687e-4609-76c3-ae54-0591f0decf62) reused simulation features that coincided with the real final features and an RFECV peak matching the real result, then had to be corrected in a v2 total-dummy revision (assistant-msg-0740451b-3f6b-010e-48fd-02918b37cea3). The system documents skill at revision 9c4d760546c4ca184546046243d171a69a461128844905a4cc88ca4c4bac0ea5 says to verify consequential names and numbers against the source but gives no method for dummy-only revisions, so this narrow amendment adds generic names, shifted counts, and a pre-send search. Other candidates were checked and rejected: cron runs all succeeded, the 54 tool failures carry no detail beyond tool names, repeated handoff suppressions are system cadence policy, and verify-before-claiming is already covered for its scopes by the managed laravel_app_delivery skill and the system store_operations and home_control skills.'
+  review_after: 2027-01-11T09:25:10.432212+00:00
+  reviewed_at: 2026-12-12T09:25:10.432212+00:00
+  run_id: sirun_3a9d7bc8a4d9435fb624cc283fc76aaf
