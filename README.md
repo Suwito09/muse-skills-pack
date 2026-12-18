@@ -18,6 +18,10 @@ bash install.sh
 
 `install.sh` menyalin semua folder di `skills/` ke `~/workspace/custom-skills/` (skill yang sudah ada ditimpa versi repo ini). Setelah itu skill langsung terbaca Muse.
 
+## Setup tim (hasil 13 langkah)
+
+Folder `setup/` berisi hasil menjalankan 13 langkah muse-self-guide mode berat versi bersih: aturan tim lengkap, templat identitas/persona, dan templat ledger. Muse device lain yang mau langsung jadi seperti setup aslinya tanpa proses ulang, ikuti `setup/README.md`.
+
 ## Isi
 
 | Skill | Kegunaan |
